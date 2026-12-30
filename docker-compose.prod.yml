@@ -36,7 +36,6 @@ services:
     container_name: artemis
     user: "artemis:artemis"
     ports:
-      - "$port_artemis_broker:61616"
       - "$port_artemis_broker_ssl:61617"
       - "$port_artemis_broker_ssl_02:61618"
       - "$port_artemis_console:8161"
